@@ -1,0 +1,39 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Typecheck
+        run: npm run typecheck
+
+      - name: Run unit tests
+        run: npm test
+
+      - name: Build workbench and CLI engine
+        run: npm run build
+
+      - name: Verify CLI validate & npm pack bundle contents
+        run: |
+          node scripts/reelforge.mjs validate examples/flowstage-launch.reelforge.json
+          node scripts/reelforge.mjs validate examples/keydock-launch.reelforge.json
+          python3 -m py_compile colab/reelforge_gpu_render.py
+          npm pack --dry-run | grep "cli/engine.mjs"

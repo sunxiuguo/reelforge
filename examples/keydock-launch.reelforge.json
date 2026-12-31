@@ -1,0 +1,183 @@
+{
+  "schemaVersion": "1.0",
+  "project": {
+    "slug": "keydock",
+    "name": "KeyDock",
+    "tagline": "MoR-agnostic licensing & zero-downtime Lemon Squeezy 2027 migration hub",
+    "repoUrl": "https://github.com/sunxiuguo/keydock",
+    "accentColor": "#F05A28",
+    "theme": "cinema-dark"
+  },
+  "fps": 30,
+  "ratios": [
+    "16:9",
+    "9:16",
+    "1:1",
+    "4:5"
+  ],
+  "audio": {
+    "ttsEngine": "edge-tts",
+    "voice": "en-US-AndrewNeural",
+    "bgmMood": "cinema-sub",
+    "targetLufs": -14
+  },
+  "cta": {
+    "label": "Audit Keys Free -> sunxiuguo.github.io/keydock",
+    "url": "https://sunxiuguo.github.io/keydock/?utm_source=reelforge&utm_campaign=keydock_launch",
+    "utmSource": "reelforge",
+    "utmCampaign": "keydock-launch"
+  },
+  "scenes": [
+    {
+      "id": "audit-hook",
+      "title": "Frame-0 LS 2027 Migration Audit",
+      "url": "https://sunxiuguo.github.io/keydock/",
+      "durationSec": 3.5,
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "actions": [
+        {
+          "type": "wait",
+          "ms": 900
+        }
+      ],
+      "camera": {
+        "fromScale": 1,
+        "toScale": 1.15,
+        "focusX": 0.48,
+        "focusY": 0.42,
+        "easing": "ease-out"
+      },
+      "caption": {
+        "headline": "Migrate Off Lemon Squeezy Without Breaking Keys",
+        "subline": "Instant browser-local readiness audit for existing licenses",
+        "position": "bottom",
+        "accentBadge": "2027 READY"
+      },
+      "voiceover": "Migrate off Lemon Squeezy without invalidating a single active customer license.",
+      "previewImage": "demos/keydock-scene-1.png"
+    },
+    {
+      "id": "dropin-sandbox",
+      "title": "Drop-in API Compatibility Sandbox",
+      "url": "https://sunxiuguo.github.io/keydock/",
+      "durationSec": 3.5,
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "actions": [
+        {
+          "type": "wait",
+          "ms": 500
+        },
+        {
+          "type": "click",
+          "selector": "button.kd-tab-btn",
+          "text": "Drop-in API Sandbox"
+        },
+        {
+          "type": "wait",
+          "ms": 600
+        }
+      ],
+      "camera": {
+        "fromScale": 1.02,
+        "toScale": 1.2,
+        "focusX": 0.52,
+        "focusY": 0.48,
+        "easing": "ease-in-out"
+      },
+      "caption": {
+        "headline": "100% Drop-In Activate & Validate Endpoints",
+        "subline": "Swap one base URL — desktop & CLI clients keep working",
+        "position": "bottom",
+        "accentBadge": "DROP-IN API"
+      },
+      "voiceover": "Test activate, validate, and deactivate endpoints with identical response payloads.",
+      "previewImage": "demos/keydock-scene-2.png"
+    },
+    {
+      "id": "ed25519-signer",
+      "title": "Offline Ed25519 Cryptographic Signer",
+      "url": "https://sunxiuguo.github.io/keydock/",
+      "durationSec": 3.5,
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "actions": [
+        {
+          "type": "wait",
+          "ms": 500
+        },
+        {
+          "type": "click",
+          "selector": "button.kd-tab-btn",
+          "text": "Offline Ed25519 Signer"
+        },
+        {
+          "type": "wait",
+          "ms": 600
+        }
+      ],
+      "camera": {
+        "fromScale": 1.04,
+        "toScale": 1.22,
+        "focusX": 0.5,
+        "focusY": 0.46,
+        "easing": "ease-in-out"
+      },
+      "caption": {
+        "headline": "Offline Ed25519 Signed Licenses Included",
+        "subline": "Verify entitlements locally with zero cloud dependency",
+        "position": "bottom",
+        "accentBadge": "ED25519"
+      },
+      "voiceover": "Issue cryptographically signed Ed25519 licenses for air-gapped and desktop apps.",
+      "previewImage": "demos/keydock-scene-3.png"
+    },
+    {
+      "id": "mor-webhooks",
+      "title": "Creem, Stripe, Paddle & Afdian Webhooks",
+      "url": "https://sunxiuguo.github.io/keydock/",
+      "durationSec": 3.5,
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "actions": [
+        {
+          "type": "wait",
+          "ms": 500
+        },
+        {
+          "type": "click",
+          "selector": "button.kd-tab-btn",
+          "text": "MoR Webhooks & Deploy"
+        },
+        {
+          "type": "wait",
+          "ms": 600
+        }
+      ],
+      "camera": {
+        "fromScale": 1.06,
+        "toScale": 1,
+        "focusX": 0.5,
+        "focusY": 0.48,
+        "easing": "ease-out"
+      },
+      "caption": {
+        "headline": "Deploy on Cloudflare Workers in Minutes",
+        "subline": "Creem · Stripe · Paddle · Afdian webhooks built in",
+        "position": "bottom",
+        "accentBadge": "EDGE READY"
+      },
+      "voiceover": "Connect Creem, Stripe, Paddle, or Afdian and deploy on Cloudflare Workers.",
+      "previewImage": "demos/keydock-scene-4.png"
+    }
+  ]
+}

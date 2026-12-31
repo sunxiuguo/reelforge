@@ -1,0 +1,182 @@
+{
+  "schemaVersion": "1.0",
+  "project": {
+    "slug": "flowstage",
+    "name": "FlowStage",
+    "tagline": "Semantic visual diff & security redline audit for self-hosted n8n workflows",
+    "repoUrl": "https://github.com/sunxiuguo/flowstage",
+    "accentColor": "#10B981",
+    "theme": "cinema-dark"
+  },
+  "fps": 30,
+  "ratios": [
+    "16:9",
+    "9:16",
+    "1:1",
+    "4:5"
+  ],
+  "audio": {
+    "ttsEngine": "edge-tts",
+    "voice": "en-US-AndrewNeural",
+    "bgmMood": "pulse-minimal",
+    "targetLufs": -14
+  },
+  "cta": {
+    "label": "Try Free Workbench -> sunxiuguo.github.io/flowstage",
+    "url": "https://sunxiuguo.github.io/flowstage/?utm_source=reelforge&utm_campaign=launch_teaser",
+    "utmSource": "reelforge",
+    "utmCampaign": "flowstage-launch"
+  },
+  "scenes": [
+    {
+      "id": "hook-diff",
+      "title": "Frame-0 Semantic Graph Diff",
+      "url": "https://sunxiuguo.github.io/flowstage/",
+      "durationSec": 3.5,
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "actions": [
+        {
+          "type": "wait",
+          "ms": 900
+        }
+      ],
+      "camera": {
+        "fromScale": 1,
+        "toScale": 1.14,
+        "focusX": 0.45,
+        "focusY": 0.48,
+        "easing": "ease-out"
+      },
+      "caption": {
+        "headline": "Stop Reading 3,000-Line n8n JSON Diffs",
+        "subline": "Semantic visual graph diff with zero position noise",
+        "position": "bottom",
+        "accentBadge": "FRAME 0"
+      },
+      "voiceover": "Stop reading three thousand line n8n JSON diffs before production deploys.",
+      "previewImage": "demos/flowstage-scene-1.png"
+    },
+    {
+      "id": "security-audit",
+      "title": "Security Redline Audit",
+      "url": "https://sunxiuguo.github.io/flowstage/",
+      "durationSec": 3.5,
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "actions": [
+        {
+          "type": "wait",
+          "ms": 600
+        },
+        {
+          "type": "click",
+          "selector": ".fs-alert-pill"
+        },
+        {
+          "type": "wait",
+          "ms": 500
+        }
+      ],
+      "camera": {
+        "fromScale": 1.04,
+        "toScale": 1.24,
+        "focusX": 0.78,
+        "focusY": 0.44,
+        "easing": "ease-in-out"
+      },
+      "caption": {
+        "headline": "Catch Leaked Keys & Open Webhooks Instantly",
+        "subline": "Automated critical severity audit on every workflow node",
+        "position": "bottom",
+        "accentBadge": "SECURITY"
+      },
+      "voiceover": "FlowStage flags hardcoded keys and open webhooks before they reach prod.",
+      "previewImage": "demos/flowstage-scene-2.png"
+    },
+    {
+      "id": "promote-prod",
+      "title": "Staging-to-Prod Promotion",
+      "url": "https://sunxiuguo.github.io/flowstage/",
+      "durationSec": 3.5,
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "actions": [
+        {
+          "type": "wait",
+          "ms": 500
+        },
+        {
+          "type": "click",
+          "selector": "button.fs-seg-btn",
+          "text": "Promote to Prod"
+        },
+        {
+          "type": "wait",
+          "ms": 500
+        }
+      ],
+      "camera": {
+        "fromScale": 1,
+        "toScale": 1.16,
+        "focusX": 0.5,
+        "focusY": 0.46,
+        "easing": "ease-in-out"
+      },
+      "caption": {
+        "headline": "Promote Staging to Prod With Confidence",
+        "subline": "Auto-remap credentials, webhooks, and env variables safely",
+        "position": "bottom",
+        "accentBadge": "GITOPS"
+      },
+      "voiceover": "Remap staging credentials and promote clean production JSON in one click.",
+      "previewImage": "demos/flowstage-scene-3.png"
+    },
+    {
+      "id": "github-action",
+      "title": "GitHub Action PR Reviewer",
+      "url": "https://sunxiuguo.github.io/flowstage/",
+      "durationSec": 3.5,
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "actions": [
+        {
+          "type": "wait",
+          "ms": 500
+        },
+        {
+          "type": "click",
+          "selector": "button.fs-seg-btn",
+          "text": "GitHub Action"
+        },
+        {
+          "type": "wait",
+          "ms": 500
+        }
+      ],
+      "camera": {
+        "fromScale": 1.06,
+        "toScale": 1,
+        "focusX": 0.5,
+        "focusY": 0.5,
+        "easing": "ease-out"
+      },
+      "caption": {
+        "headline": "MIT Open Source + GitHub Action Ready",
+        "subline": "100% browser-local diffing · Zero data leaves your infra",
+        "position": "bottom",
+        "accentBadge": "SHIP IT"
+      },
+      "voiceover": "Run FlowStage in your browser or drop the MIT GitHub Action into every PR.",
+      "previewImage": "demos/flowstage-scene-4.png"
+    }
+  ]
+}

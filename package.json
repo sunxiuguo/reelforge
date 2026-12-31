@@ -1,0 +1,63 @@
+{
+  "name": "reelforge",
+  "version": "0.1.0",
+  "description": "Declarative SaaS & GitHub repo launch video and 4-ratio ad generator powered by Playwright real-UI capture, Google Colab GPU (NVENC), and FFmpeg smooth-zoom compositing.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://sunxiuguo.github.io/reelforge/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sunxiuguo/reelforge.git"
+  },
+  "keywords": [
+    "saas-video",
+    "launch-video",
+    "playwright",
+    "ffmpeg",
+    "google-colab",
+    "product-hunt",
+    "demo-video",
+    "video-automation",
+    "open-source",
+    "indie-hackers"
+  ],
+  "files": [
+    "cli/engine.mjs",
+    "scripts/",
+    "colab/",
+    "examples/",
+    "README.md",
+    "LICENSE"
+  ],
+  "bin": {
+    "reelforge": "./scripts/reelforge.mjs"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build:engine": "node scripts/build-cli.mjs",
+    "prepack": "npm run build:engine",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build && npm run build:engine",
+    "preview": "vite preview --host 127.0.0.1 --port 4175",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "lucide-react": "^0.475.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "optionalDependencies": {
+    "playwright-core": "^1.50.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.4",
+    "@types/react": "^19.0.6",
+    "@types/react-dom": "^19.0.4",
+    "@vitejs/plugin-react": "^4.3.4",
+    "esbuild": "^0.25.0",
+    "typescript": "^5.7.3",
+    "vite": "^6.1.0",
+    "vitest": "^3.0.5"
+  }
+}
