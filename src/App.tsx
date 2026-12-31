@@ -404,8 +404,8 @@ export function App() {
           <a href="https://afdian.com/a/neatjar" target="_blank" rel="noreferrer">
             爱发电 (CNY)
           </a>
-          <a href="mailto:sunxg5512@gmail.com?subject=ReelForge%2048h%20Launch%20Video%20Sprint">
-            sunxg5512@gmail.com
+          <a href="#launch-sprint">
+            Book 48h Launch Sprint
           </a>
         </div>
       </footer>
