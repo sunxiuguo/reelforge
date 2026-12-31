@@ -2,5 +2,7 @@ node_modules/
 dist/
 cli/
 .reelforge-work/
+__pycache__/
+*.pyc
 *.log
 .DS_Store
