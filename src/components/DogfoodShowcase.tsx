@@ -17,23 +17,23 @@ const DOGFOOD_DEMOS: DemoItem[] = [
     id: 'flowstage',
     name: 'FlowStage — n8n Semantic Visual Diff',
     tagline:
-      'Captured live from sunxiuguo.github.io/flowstage/ across Graph Diff, Security Redline Audit, Promote to Prod, and GitHub Action.',
+      'GSAP motion-graphics launch film: kinetic 3,142-line JSON diff hook, rebuilt interactive node graph, security redline drawer, real 1440×900 UI montage & custom 128 BPM -14 LUFS score.',
     mp4Url: 'demos/flowstage-16x9.mp4',
     gifUrl: 'demos/flowstage-readme.gif',
     posterUrl: 'demos/flowstage-scene-1.png',
     liveUrl: 'https://sunxiuguo.github.io/flowstage/',
-    specs: '1280×720 · 30fps · 14.0s · 4 Real UI Scenes',
+    specs: '1920×1080 · 30fps · 25.5s · GSAP + Custom -14 LUFS Score',
   },
   {
     id: 'keydock',
     name: 'KeyDock — Lemon Squeezy 2027 Migration Hub',
     tagline:
-      'Captured live from sunxiuguo.github.io/keydock/ across Migration Audit, Drop-in API Sandbox, Ed25519 Offline Signer, and MoR Webhooks.',
+      'Swiss editorial launch film: 2027-03-31 sunset countdown, animated drop-in Base URL swap, live migration ledger metrics, real UI workbench & custom D-major -14 LUFS score.',
     mp4Url: 'demos/keydock-16x9.mp4',
     gifUrl: 'demos/keydock-readme.gif',
     posterUrl: 'demos/keydock-scene-1.png',
     liveUrl: 'https://sunxiuguo.github.io/keydock/',
-    specs: '1280×720 · 30fps · 14.0s · 4 Real UI Scenes',
+    specs: '1920×1080 · 30fps · 25.5s · GSAP + Custom -14 LUFS Score',
   },
 ];
 
@@ -47,13 +47,13 @@ export function DogfoodShowcase() {
     <section className="rf-section" id="dogfood-demos">
       <div className="rf-section-header">
         <div>
-          <h2>Rendered With ReelForge — Real Dogfood Teasers</h2>
+          <h2>Flagship Launch Films — Real Production Demos</h2>
           <p>
-            Every frame below was captured directly from live production web apps using Playwright and
-            composited by the ReelForge FFmpeg engine. Zero mockups, zero manual screen recording.
+            Full 1080p motion-graphics launch films combining kinetic typography, rebuilt UI
+            choreography, live production captures, and beat-locked -14 LUFS original scores.
           </p>
         </div>
-        <div className="rf-demo-specs">NVENC GPU Verified · Frame-0 Hook · Safe-Zone Captions</div>
+        <div className="rf-demo-specs">1080p · GSAP Choreography · Custom -14 LUFS Score</div>
       </div>
 
       <div className="rf-demo-grid">
