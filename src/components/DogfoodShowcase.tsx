@@ -17,12 +17,12 @@ const DOGFOOD_DEMOS: DemoItem[] = [
     id: 'flowstage',
     name: 'FlowStage — n8n Semantic Visual Diff',
     tagline:
-      'GSAP motion-graphics launch film: kinetic 3,142-line JSON diff hook, rebuilt interactive node graph, security redline drawer, real 1440×900 UI montage & custom 128 BPM -14 LUFS score.',
+      '3D spatial launch film: real 2880×1800 FlowStage UI sliced into floating Z-depth panels, kinetic 3,142-line JSON diff slash, elevated FS-AI-009 redline card, and beat-locked 120 BPM -14 LUFS real-track score.',
     mp4Url: 'demos/flowstage-16x9.mp4',
     gifUrl: 'demos/flowstage-readme.gif',
     posterUrl: 'demos/flowstage-scene-1.png',
     liveUrl: 'https://sunxiuguo.github.io/flowstage/',
-    specs: '1920×1080 · 30fps · 25.5s · GSAP + Custom -14 LUFS Score',
+    specs: '1920×1080 · 30fps · 26.4s · 3D Spatial Camera + Beat-Locked -14 LUFS Score',
   },
   {
     id: 'keydock',
